@@ -137,6 +137,7 @@ function ViewAll() {
         document.writeln("<h2>No records found.</h2>")
     } else {
         for (var i = 0; i < studentData.length; i++) {
+            document.writeln(  "<h1>personal details</h1>")
             document.writeln("<h3>Name: " + studentData[i].name + "</h3>")
             document.writeln("<h3>Contact: " + studentData[i].contact + "</h3>")
             document.writeln("<h3>Relation: " + studentData[i].relation + "</h3>")
